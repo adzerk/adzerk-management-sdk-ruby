@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## [0.33] - 2026-12-02
+
+Updated `activesupport` from 7.0.10 to 8.1.4.1 in the development lockfile
+(`Gemfile.lock`), which fixes 4 Dependabot alerts. The gem's runtime dependencies in
+`adzerk.gemspec` don't change, so applications that use the gem still choose their own
+`activesupport` version.
+
+### Pull requests
+
+- [MGMT-1361] Resolve Dependabot alerts (#83)
+
 ## [0.32] - 2026-11-27
 
 Removed the `rest-client` dependency, which is no longer maintained upstream.
